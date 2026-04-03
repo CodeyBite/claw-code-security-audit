@@ -126,11 +126,10 @@ This audit was conducted for **educational and portfolio purposes only** as a st
 ## 👤 About the Auditor
 
 **Kosal Marathe**
-- Computer Engineering Diploma — GTU, Surat (2026)
-- Security Intern — Sentrolis Infosec (CERT-In Empaneled, Mile2 Partner)
+- ICT Engineering Diploma — GTU, Surat (2026)
 - Focus: GRC, Cloud Security, Indian Regulatory Compliance (DPDPA, CERT-In, NCIIPC)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/YOUR_LINKEDIN_HERE)
+[![LinkedIn](www.linkedin.com/in/kosal-marathe)
 
 ---
 
